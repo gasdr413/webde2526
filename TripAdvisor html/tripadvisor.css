@@ -1,0 +1,146 @@
+body{
+    background-color: lightblue;
+    margin: 15px 30px 15px 30px;
+    
+}
+
+h2{
+    background-color: lightcyan;
+    font-family: "Palatino Linotype", "Book Antiqua", serif;
+    padding: 10px;
+}
+
+.navigation-header{
+    background-color: lightskyblue;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.navigation-header h1{
+    color: white;
+    font-size: 35px;
+    padding: 10px;
+    margin: 10px;
+}
+
+.navigation-menu{
+    display: flex;
+    list-style-type: none;
+}
+
+.navigation-menu li{
+    margin: 0 20px;
+}
+
+.navigation-menu a{
+    color: navy;
+    font-size: 18px;
+    padding: 8px 12px;
+    transition: background-color 0.3s ease;
+}
+
+.navigation-menu a:hover{
+    background-color: beige;
+    border-radius: 5px;
+}
+
+a{
+    color: black;
+}
+
+.flag-img {
+    width: 200px;
+    height: 115px;
+    display: block;
+    margin: 0 auto;
+}
+
+table{
+    background-color: white;
+}
+
+table tr:nth-child(odd){
+    background-color: #e0e0e0;
+}
+
+table tr:nth-child(even){
+    background-color: #f9f9f9;
+}
+
+.map-container{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.map-img{
+    width: 300px;
+    height: auto;
+}
+
+.location-list li{
+    margin-bottom: 10px; 
+}
+
+.location-list a{
+    font-size: 20px;
+}
+
+@media (max-width: 900px) {
+    .navigation-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .navigation-menu {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 10px;
+    }
+
+    .map-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .map-img {
+        width: 80%;
+        max-width: 350px;
+    }
+}
+
+@media (max-width: 600px) {
+    body {
+        margin: 10px;
+    }
+
+    .navigation-header h1 {
+        font-size: 26px;
+        margin: 5px 0;
+    }
+
+    .navigation-menu a {
+        font-size: 16px;
+        padding: 6px 10px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    .map-img {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+    .flag-img {
+        width: 150px;
+        height: auto;
+    }
+}

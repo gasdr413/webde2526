@@ -1,0 +1,122 @@
+body {
+            font-family: "Palatino Linotype", "Book Antiqua";
+            background-color: lightblue;
+            color:  black;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            font-family: "Palatino Linotype", "Book Antiqua";
+            background-color: white;
+            color: white;
+            padding: 10px 0;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 36px;
+            background-color: lightskyblue;
+            color: white;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+    summary{
+            background-color: lightcyan;
+            margin: 8px 0;
+            padding: 10px;
+            border-radius: 5px; 
+    }
+
+    summary a:hover{
+        background-color: beige;
+    }
+        footer a:hover{
+            background-color: beige;
+        }
+        footer{
+            background-color: lightskyblue;
+         color: white;
+            padding: 10px;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 900px) {
+
+    h1 {
+        font-size: 30px;
+    }
+
+    summary {
+        font-size: 18px;
+        padding: 12px;
+    }
+
+    .sight-info {
+        max-width: 90%;
+        margin: 0 auto;
+        padding: 10px;
+    }
+
+    .sight-info img {
+        width: 80%;
+        height: auto;
+    }
+
+    .sight-info p {
+        font-size: 17px;
+        line-height: 1.4;
+    }
+
+    footer {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 26px;
+        padding: 10px;
+    }
+
+    main {
+        padding: 10px;
+    }
+
+    summary {
+        font-size: 16px;
+        padding: 10px;
+    }
+
+    .sight-info {
+        max-width: 100%;
+        padding: 10px;
+        text-align: left;
+    }
+
+    .sight-info img {
+        width: 100%;
+        height: auto;
+        margin: 10px 0;
+    }
+
+    .sight-info p {
+        font-size: 16px;
+    }
+
+    footer {
+        font-size: 16px;
+        padding: 10px;
+    }
+
+    footer a {
+        padding: 8px 12px;
+        font-size: 16px;
+        display: inline-block;
+    }
+}

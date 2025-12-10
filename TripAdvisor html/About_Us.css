@@ -1,0 +1,107 @@
+body {
+    background-color: lightblue;
+    margin: 0;
+    padding: 0;
+    font-family: "Palatino Linotype", "Book Antiqua", serif;
+}
+
+h1 {
+    background-color: lightskyblue;
+    padding: 20px;
+    color: white;
+    text-align: center;
+    margin: 0;
+}
+
+.back-button {
+    display: inline-block;
+    padding: 10px 20px;
+    border: 2px solid navy;
+    color: navy;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.25s;
+    font-weight: 500;
+    margin: 20px auto;
+}
+
+.back-button:hover {
+    background: navy;
+    color: white;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    width: 90%;
+    max-width: 1000px;
+    margin: 20px auto;
+}
+
+.grid-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
+    font-size: 20px;
+    border-radius: 8px;
+    background-size: cover; 
+    background-position: center;
+    background-repeat: no-repeat;
+    color: black;
+    text-align: center;
+}
+
+.image {
+    border-radius: 50%;
+    border: 3px solid;
+    margin-bottom: 10px;
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .grid-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        width: 95%;
+    }
+
+    .grid-item {
+        font-size: 18px;
+        padding: 12px;
+    }
+
+    .image {
+        width: 120px;
+        height: 120px;
+    }
+
+    .back-button {
+        font-size: 16px;
+        padding: 8px 15px;
+    }
+}
+
+@media (max-width: 900px) {
+    .grid-container {
+        grid-template-columns: 1fr 1fr;
+        width: 95%;
+    }
+
+    .image {
+        width: 130px;
+        height: 130px;
+    }
+}
+
+

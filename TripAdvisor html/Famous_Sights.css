@@ -1,0 +1,106 @@
+body {
+    font-family: "Palatino Linotype", "Book Antiqua";
+    background-color: lightblue;
+    color: black;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    margin: 0;
+    font-size: 36px;
+    background-color: lightskyblue;
+    color: white;
+    padding: 15px;
+}
+
+summary {
+    background-color: lightcyan;
+    margin: 10px auto;
+    padding: 12px;
+    border-radius: 5px;
+    width: 80%;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+details {
+    margin-bottom: 20px;
+}
+
+.sight-info {
+    padding: 10px;
+    width: 85%;
+    margin: auto;
+}
+
+.sight-info img {
+    width: 80%;
+    max-width: 450px;
+    height: auto;
+    border-radius: 8px;
+    margin: 10px 0;
+}
+
+footer {
+    background-color: lightskyblue;
+    color: white;
+    padding: 12px;
+    margin-top: 30px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+footer a:hover {
+    background-color: beige;
+    color: black;
+}
+
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 28px;
+        padding: 10px;
+    }
+
+    summary {
+        width: 90%;
+        font-size: 18px;
+        padding: 10px;
+    }
+
+    .sight-info {
+        width: 95%;
+    }
+
+    .sight-info img {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    p {
+        font-size: 16px;
+        line-height: 1.4;
+        padding: 0 10px;
+    }
+
+    footer a {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 900px) {
+
+    summary {
+        width: 85%;
+    }
+
+    .sight-info img {
+        width: 90%;
+    }
+}

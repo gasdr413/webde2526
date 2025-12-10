@@ -1,0 +1,132 @@
+body{
+    background-color: lightblue;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: "Palatino Linotype", "Book Antiqua", serif;
+    color: white;
+}
+
+.location-info{
+    background-color: rgba(0, 0, 0, 0.6);
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px 30px;
+    border-radius: 12px;
+}
+
+.location-info h2{
+    border-bottom: 2px solid navy;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+.location-info h2 + p{
+    font-size: 1.2em;
+    color: navy;
+    margin-bottom: 15px;
+}
+.location-info img{
+    display: block;
+    margin: 0 auto 20px auto;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+}
+.location-info ul{
+    list-style-type: square;
+    padding-left: 20px;
+}
+.location-info ul li ul {
+    list-style-type: circle;
+    padding-left: 20px;
+}
+
+.location-info ul li ul li ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+.location-info ul li:first-child {
+    font-weight: bold;
+}
+
+.location-info ul li:last-child {
+    color: white;
+}
+
+a {
+    color: navy;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    margin: 20px auto;
+    padding: 10px 15px;
+    border: 1px solid black;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+a:hover{
+    background-color: whitesmoke;
+    color: black;
+    cursor: pointer;
+}
+a:visited{
+    background-color: gray;
+}
+.location-info ul li {
+    margin: 5px 0;
+    line-height: 1.4;
+}
+@media (max-width: 900px) {
+    .location-info {
+        max-width: 90%;
+        padding: 20px;
+    }
+
+    body {
+        padding: 0 10px;
+    }
+
+    .location-info img {
+        width: 80%;
+        height: auto;
+    }
+}
+
+@media (max-width: 600px) {
+    .location-info {
+        max-width: 100%;
+        padding: 15px;
+        margin: 20px auto;
+    }
+
+    .location-info h2 {
+        font-size: 22px;
+        text-align: center;
+    }
+
+    .location-info img {
+        width: 100%;
+        height: auto;
+    }
+
+    .location-info ul {
+        padding-left: 15px;
+        font-size: 15px;
+    }
+
+    .location-info ul li ul,
+    .location-info ul li ul li ul {
+        padding-left: 15px;
+    }
+
+    p {
+        font-size: 16px;
+        text-align: center;
+    }
+
+    a {
+        font-size: 16px;
+        padding: 8px 12px;
+    }
+}
